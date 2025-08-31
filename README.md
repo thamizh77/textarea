@@ -15,7 +15,3 @@ If the maximum limit is reached, typing is blocked and a warning is displayed.
 - CSS  
 - JavaScript  
 
-## How to Use
-1. Clone this repository:  
-   ```bash
-   git clone https://github.com/your-username/live-textarea-counter.git
